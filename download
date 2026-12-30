@@ -1,0 +1,15 @@
+# ห้ามนำข้อมูลจริงขึ้น repo
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.pdf
+*.zip
+*.png
+*.jpg
+
+# ไฟล์ระบบและความลับ
+.env*
+.DS_Store
+Thumbs.db
+~$*
